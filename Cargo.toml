@@ -1,0 +1,7 @@
+[package]
+name = "revolt"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+revault-identity = { path = "./revault-identity" }
