@@ -1,4 +1,4 @@
-use revault_secure_message::scheme::EncryptionScheme;
+use tessel_secure_message::scheme::EncryptionScheme;
 
 pub struct Receiver {
     pub username: String,

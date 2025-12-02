@@ -1,7 +1,8 @@
 [package]
-name = "revolt"
+name = "tessel"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-revault-identity = { path = "./revault-identity" }
+tessel-identity = { path = "./tessel-identity" }
+tessel-network = { path = "./tessel-network" }

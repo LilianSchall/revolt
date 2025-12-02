@@ -1,3 +1,3 @@
-# REvault
+# Tessel
 
-REvault, a peer to peer messaging app.
+Tessel, a peer to peer messaging app.

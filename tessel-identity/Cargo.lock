@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "revault-identity"
+name = "tessel-identity"
 version = "0.1.0"
